@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "930406646981",
+    "project_id": "fir-chatapp-acca7",
+    "storage_bucket": "fir-chatapp-acca7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930406646981:android:25c96d59a21e6c8e5a9cac",
+        "android_client_info": {
+          "package_name": "com.example.app12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzxHQ_xtn5MOjKGzjUrczaRI-I1gIu_z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930406646981:android:500442ad37430a8b5a9cac",
+        "android_client_info": {
+          "package_name": "com.example.scaas_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzxHQ_xtn5MOjKGzjUrczaRI-I1gIu_z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
